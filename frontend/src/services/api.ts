@@ -78,7 +78,7 @@ export async function fetchPublicGitHubRecap(
 
 export async function fetchAuthStatus(): Promise<AuthSessionStatus> {
   try {
-    const res = await fetch("/api/gitlore/auth/me", {
+    const res = await fetch(`${BACKEND_PUBLIC_BASE}/api/auth/me`, {
       credentials: "include",
       cache: "no-store",
     });
@@ -117,7 +117,7 @@ export async function fetchActiveRecap(year = 2026): Promise<{
   source: "authenticated" | "public-github" | "demo";
 }> {
   try {
-    const res = await fetch(`/api/gitlore/recap/${year}`, {
+    const res = await fetch(`${BACKEND_PUBLIC_BASE}/api/recap/${year}`, {
       credentials: "include",
       cache: "no-store",
     });
@@ -145,7 +145,7 @@ export async function fetchActiveRecap(year = 2026): Promise<{
 export async function generateRecapOnBackend(
   year = 2026
 ): Promise<AnnualRecapData> {
-  const res = await fetch(`/api/gitlore/recap/${year}/generate`, {
+  const res = await fetch(`${BACKEND_PUBLIC_BASE}/api/recap/${year}/generate`, {
     method: "POST",
     credentials: "include",
   });
@@ -158,7 +158,7 @@ export async function generateRecapOnBackend(
 
 export async function disconnectAndDeleteData(): Promise<void> {
   clearCustomRecap();
-  const res = await fetch("/api/gitlore/account", {
+  const res = await fetch(`${BACKEND_PUBLIC_BASE}/api/account`, {
     method: "DELETE",
     credentials: "include",
   });
