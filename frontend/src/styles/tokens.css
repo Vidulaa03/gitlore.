@@ -1,0 +1,27 @@
+:root {
+  /* GitLore Brand Palette */
+  --gl-orange: #FF5738;
+  --gl-lime: #D5FF36;
+  --gl-purple: #7957FF;
+  --gl-pink: #FF79B9;
+  --gl-black: #151515;
+  --gl-cream: #F5F1E8;
+
+  /* Ink & Surface Tokens */
+  --gl-ink: #151515;
+  --gl-ink-inverse: #F5F1E8;
+  --gl-border-thick: 3px solid #151515;
+  --gl-shadow-hard: 6px 6px 0px #151515;
+  --gl-shadow-hard-lg: 10px 10px 0px #151515;
+  --gl-shadow-cream: 6px 6px 0px #F5F1E8;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-punch: "Archivo Black", "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Motion */
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}

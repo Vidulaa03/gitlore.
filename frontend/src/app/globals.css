@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--gl-cream);
+    color: var(--gl-black);
+    font-family: var(--font-body);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--gl-cream);
+    color: var(--gl-black);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--gl-lime);
+    color: var(--gl-black);
+  }
+}
+
+/* Expressive typography utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-punch {
+  font-family: var(--font-punch);
+}
+
+.font-mono-lore {
+  font-family: var(--font-mono);
+}
+
+/* Neo-editorial & wrapped graphic textures */
+.bg-halftone {
+  background-image: radial-gradient(rgba(21, 21, 21, 0.16) 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+}
+
+.bg-halftone-light {
+  background-image: radial-gradient(rgba(245, 241, 232, 0.2) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.bg-grid-paper {
+  background-image:
+    linear-gradient(to right, rgba(21, 21, 21, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 21, 21, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 241, 232, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 241, 232, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Brutal-playful borders & shadows */
+.lore-card {
+  border: 3px solid #151515;
+  box-shadow: 6px 6px 0px #151515;
+}
+
+.lore-card-lg {
+  border: 3px solid #151515;
+  box-shadow: 10px 10px 0px #151515;
+}
+
+.lore-btn {
+  border: 3px solid #151515;
+  box-shadow: 5px 5px 0px #151515;
+  transition: transform 0.15s var(--ease-snappy), box-shadow 0.15s var(--ease-snappy);
+}
+
+.lore-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #151515;
+}
+
+.lore-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0px #151515;
+}
+
+/* Marquee animation */
+@keyframes lore-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-lore-marquee {
+  display: flex;
+  width: max-content;
+  animation: lore-marquee 22s linear infinite;
+}
+
+/* Glitch hover accent */
+@keyframes lore-jitter {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(-2px, 1px) rotate(-0.5deg); }
+  50% { transform: translate(2px, -1px) rotate(0.5deg); }
+  75% { transform: translate(-1px, -1px) rotate(0deg); }
+}
+
+.hover-jitter:hover {
+  animation: lore-jitter 0.35s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lore-marquee {
+    animation: none;
+  }
+  .hover-jitter:hover {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
