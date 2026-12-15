@@ -4,7 +4,7 @@ import { useCallback, useRef, useState } from "react";
 
 /**
  * Optional Web Audio API synthesizer for playful UI pops & transitions.
- * Sound is strictly OFF by default per GitLore accessibility guidelines.
+ * Sound is strictly OFF by default per GitWrapped accessibility guidelines.
  */
 export function useSoundFx() {
   const [soundEnabled, setSoundEnabled] = useState(false);

@@ -45,7 +45,7 @@ export function StarterPackCard({
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `gitlore-${recap.year}-starter-pack.png`;
+      a.download = `gitwrapped-${recap.year}-starter-pack.png`;
       a.click();
       URL.revokeObjectURL(url);
     } finally {
@@ -99,7 +99,7 @@ export function StarterPackCard({
 
         <div className="mt-6 flex items-center justify-between rounded-2xl border-[3px] border-[#151515] bg-[#151515] px-5 py-4 text-[#D5FF36]">
           <span className="font-punch text-2xl uppercase">THAT&apos;S SO YOU.</span>
-          <span className="font-punch text-xl text-[#F5F1E8]">gitlore.</span>
+          <span className="font-punch text-xl text-[#F5F1E8]">gitwrapped.</span>
         </div>
       </div>
 

@@ -11,7 +11,7 @@ const port = Number(process.env.SERVER_PORT || 8080);
 try {
   await initializeDatabase();
   const server = app.listen(port, () => {
-    console.log(`GitLore Express backend listening on port ${port}`);
+    console.log(`GitWrapped Express backend listening on port ${port}`);
   });
 
   for (const signal of ["SIGINT", "SIGTERM"]) {

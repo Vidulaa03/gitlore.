@@ -65,7 +65,7 @@ export default function AchievementsPage() {
   );
 
   async function shareAchievement(item: AchievementItem) {
-    const text = `I unlocked "${item.name}" on GitLore 2026 (${item.progressLabel})!`;
+    const text = `I unlocked "${item.name}" on GitWrapped 2026 (${item.progressLabel})!`;
     if (navigator.share) {
       try {
         await navigator.share({ title: item.name, text });

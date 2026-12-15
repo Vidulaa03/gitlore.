@@ -19,7 +19,7 @@ export function Footer() {
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 md:col-span-7">
           <div className="space-y-3">
             <h3 className="font-mono-lore text-xs font-bold uppercase tracking-widest text-[#FF79B9]">
-              About GitLore
+              About GitWrapped
             </h3>
             <ul className="space-y-2 text-sm text-[#F5F1E8]/80">
               <li>
@@ -100,7 +100,7 @@ export function Footer() {
 
       <div className="border-t border-[#F5F1E8]/15">
         <div className="mx-auto flex w-full max-w-[1600px] flex-col items-start justify-between gap-3 px-4 py-5 font-mono-lore text-xs text-[#F5F1E8]/60 sm:flex-row sm:items-center sm:px-8 lg:px-10">
-          <span>© {new Date().getFullYear()} GitLore. Not affiliated with GitHub, Inc.</span>
+          <span>© {new Date().getFullYear()} GitWrapped. Not affiliated with GitHub, Inc.</span>
           <span>Made for developers who ship, experiment, and break staging on Fridays.</span>
         </div>
       </div>

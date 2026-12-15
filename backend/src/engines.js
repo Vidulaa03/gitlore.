@@ -197,7 +197,7 @@ export function classifyPersonality(input) {
     tagline: primary.tagline,
     description: `Observed across ${repositoriesTouched} repositories and ${activeLanguageCount} active languages with ${pullRequests} pull requests. Derived strictly from activity patterns.`,
     disclaimer:
-      "Playful GitLore archetype derived transparently from observable repository, language, and PR distribution — never a scientific metric or measure of engineering ability.",
+      "Playful GitWrapped archetype derived transparently from observable repository, language, and PR distribution — never a scientific metric or measure of engineering ability.",
     dominantColor: primary.dominantColor,
     evidence: [
       { signal: "Project Breadth", value: `${repositoriesTouched} active repositories`, weight: 0.35 },

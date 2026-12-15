@@ -36,7 +36,7 @@ async function proxyRequest(
     const isJson = contentType.includes("application/json");
     const body = await upstream.text();
 
-    // If upstream is another app on :8080 (e.g. HTML 404 or non-GitLore 404) or unauthenticated read:
+    // If upstream is another app on :8080 (e.g. HTML 404 or non-GitWrapped 404) or unauthenticated read:
     // return clean 200 JSON so browser DevTools stays free of spurious 404/401 noise in Demo/Public mode.
     if (subPath === "auth/me" && (!upstream.ok || !isJson)) {
       return NextResponse.json({
@@ -75,7 +75,7 @@ async function proxyRequest(
     return NextResponse.json(
       {
         code: "backend_offline",
-        message: "GitLore backend is not reachable on this host.",
+        message: "GitWrapped backend is not reachable on this host.",
       },
       { status: 503 }
     );

@@ -21,7 +21,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b-[3px] border-[#151515] bg-[#F5F1E8]/95 backdrop-blur-sm">
       <div className="mx-auto flex w-full max-w-[1600px] items-center justify-between px-4 py-3 sm:px-8 lg:px-10">
-        <Link href="/" aria-label="GitLore home" className="focus:outline-none">
+        <Link href="/" aria-label="GitWrapped home" className="focus:outline-none">
           <BrandLogo size="md" />
         </Link>
 

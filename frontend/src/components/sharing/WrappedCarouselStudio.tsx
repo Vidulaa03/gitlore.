@@ -33,7 +33,7 @@ export function WrappedCarouselStudio({
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `gitlore-${recap.year}-slide-${index + 1}.png`;
+    a.download = `gitwrapped-${recap.year}-slide-${index + 1}.png`;
     a.click();
     URL.revokeObjectURL(url);
   }
@@ -51,7 +51,7 @@ export function WrappedCarouselStudio({
   }
 
   async function copyConfession(id: string, text: string, receipt: string) {
-    await navigator.clipboard?.writeText(`"${text}" — ${receipt} (via GitLore)`);
+    await navigator.clipboard?.writeText(`"${text}" — ${receipt} (via GitWrapped)`);
     setCopiedId(id);
     setTimeout(() => setCopiedId(null), 1800);
   }
@@ -144,7 +144,7 @@ export function WrappedCarouselStudio({
 
             <div className="mt-8 flex items-center justify-between border-t-2 border-[#151515]/15 pt-4 font-mono-lore text-xs font-bold">
               <span>{current.footerTag}</span>
-              <span>gitlore.</span>
+              <span>gitwrapped.</span>
             </div>
           </div>
         </div>

@@ -40,7 +40,7 @@ export default function ProfilePage() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `gitlore-${recap.year}-${format}.png`;
+      a.download = `gitwrapped-${recap.year}-${format}.png`;
       a.click();
       URL.revokeObjectURL(url);
     } finally {
@@ -62,7 +62,7 @@ export default function ProfilePage() {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `GitLore ${recap.year} Developer Card`,
+          title: `GitWrapped ${recap.year} Developer Card`,
           text: `${recap.personality.title} · ${recap.totals.commits} commits · Top language: ${recap.topLanguage.name}`,
           url,
         });

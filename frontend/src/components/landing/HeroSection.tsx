@@ -180,7 +180,7 @@ export function HeroSection() {
               <div className="flex items-center justify-between gap-2">
                 <DemoBadge label="SAMPLE PREVIEW" />
                 <span className="font-mono-lore text-xs font-bold text-[#D5FF36]">
-                  #GITLORE2026
+                  #GITWRAPPED2026
                 </span>
               </div>
 

@@ -403,7 +403,7 @@ export function Slide02YearInNumbers({ recap }: { recap: AnnualRecapData }) {
 
       {/* Subtle bottom story tag so bottom edge feels composed */}
       <div className="relative z-10 hidden justify-between font-mono-lore text-[10px] text-[#F5F1E8]/45 lg:flex">
-        <span>@{recap.user.username} · gitlore {recap.year}</span>
+        <span>@{recap.user.username} · GitWrapped {recap.year}</span>
         <span>verified activity snapshot · zero productivity scoring</span>
       </div>
     </div>

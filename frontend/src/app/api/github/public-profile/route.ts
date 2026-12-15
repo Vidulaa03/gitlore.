@@ -19,7 +19,7 @@ import type {
 
 const GH_HEADERS: Record<string, string> = {
   Accept: "application/vnd.github+json",
-  "User-Agent": "GitLore-App/1.0",
+  "User-Agent": "GitWrapped-App/1.0",
   "X-GitHub-Api-Version": "2022-11-28",
 };
 

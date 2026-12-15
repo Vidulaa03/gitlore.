@@ -124,7 +124,7 @@ export default function RecapPage() {
           <div className="flex flex-wrap items-center gap-2 sm:gap-3">
             <Link
               href="/"
-              aria-label="Back to GitLore home"
+              aria-label="Back to GitWrapped home"
               className="inline-flex items-center gap-2 rounded-xl border-2 border-[#151515] bg-[#F5F1E8] px-3 py-1.5 text-[#151515] shadow-[3px_3px_0px_#151515]"
             >
               <Home className="h-4 w-4" />

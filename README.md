@@ -1,8 +1,8 @@
-# GitLore
+# GitWrapped
 
 **Your commits have a story. We tell it.**
 
-GitLore transforms a developer's GitHub activity into a playful, maximalist, Spotify-Wrapped-inspired annual recap, interactive mini-games, unlockable achievements, and exportable developer identity cards.
+GitWrapped transforms a developer's GitHub activity into a playful, maximalist, Spotify-Wrapped-inspired annual recap, interactive mini-games, unlockable achievements, and exportable developer identity cards.
 
 ---
 
@@ -54,6 +54,6 @@ The backend loads the root `.env`, listens on port `8080`, and creates `backend/
 ## Data Accuracy & Privacy Commitments
 
 - **Clearly separated metrics**: Commits, Contributions, Pull Requests, Issues, and Repositories Touched are calculated independently and documented in `/privacy`.
-- **No productivity scoring**: GitLore never claims commit volume reflects engineering skill or hours worked, and never infers coding hours from commit timestamps.
-- **Demo Mode transparency**: When unauthenticated or offline, GitLore displays clearly labelled illustrative demo data (`DEMO_RECAP_DATA`) and never fakes OAuth success.
+- **No productivity scoring**: GitWrapped never claims commit volume reflects engineering skill or hours worked, and never infers coding hours from commit timestamps.
+- **Demo Mode transparency**: When unauthenticated or offline, GitWrapped displays clearly labelled illustrative demo data (`DEMO_RECAP_DATA`) and never fakes OAuth success.
 - **Token security**: GitHub OAuth tokens remain strictly on the backend, encrypted via AES-GCM, and are never sent to browser JavaScript.

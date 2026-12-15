@@ -48,7 +48,7 @@ export default function CodingTwinPage() {
                     Why You See Zero Fake Matches Right Now
                   </h2>
                   <p className="mt-1 font-display text-sm font-medium">
-                    GitLore refuses to invent synthetic developer profiles or fake
+                    GitWrapped refuses to invent synthetic developer profiles or fake
                     match percentages. Real Coding Twin matching activates once a
                     sufficient opt-in community cohort is connected on the backend.
                   </p>

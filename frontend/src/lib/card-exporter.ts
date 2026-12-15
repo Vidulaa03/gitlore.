@@ -121,7 +121,7 @@ export async function exportDeveloperCardPng(
 
   ctx.fillStyle = "#D5FF36";
   ctx.font = `900 ${options.format === "linkedin" ? 32 : 42}px "Space Grotesk", Arial, sans-serif`;
-  ctx.fillText("gitlore.", pad + 36, pad + headerH * 0.65);
+  ctx.fillText("gitwrapped.", pad + 36, pad + headerH * 0.65);
 
   ctx.fillStyle = "#F5F1E8";
   ctx.font = `700 ${options.format === "linkedin" ? 20 : 26}px "JetBrains Mono", monospace`;
@@ -209,7 +209,7 @@ export async function exportDeveloperCardPng(
 
   ctx.fillStyle = "#151515";
   ctx.font = `700 ${options.format === "linkedin" ? 18 : 24}px "JetBrains Mono", monospace`;
-  ctx.fillText("YOUR COMMITS HAVE A STORY. — GITLORE.DEV", innerX, pad + cardH - 34);
+  ctx.fillText("YOUR COMMITS HAVE A STORY. — GITWRAPPED", innerX, pad + cardH - 34);
 
   return canvasToBlob(canvas);
 }
@@ -301,7 +301,7 @@ export async function exportStarterPackPng(
 
   ctx.fillStyle = "#F5F1E8";
   ctx.font = `700 28px "JetBrains Mono", monospace`;
-  ctx.fillText("gitlore.", width - 220, 1166);
+  ctx.fillText("gitwrapped.", width - 220, 1166);
 
   return canvasToBlob(canvas);
 }
@@ -339,7 +339,7 @@ export function getCarouselSlides(
       kicker: `${handle} · ${recap.year} ARCHETYPE`,
       headline: recap.personality.title,
       body: recap.personality.tagline,
-      footerTag: "SLIDE 1/6 · GITLORE",
+      footerTag: "SLIDE 1/6 · GITWRAPPED",
     },
     {
       index: 1,
@@ -351,7 +351,7 @@ export function getCarouselSlides(
       kicker: `${handle} · THE RECEIPTS`,
       headline: `${recap.totals.commits.toLocaleString()} COMMITS`,
       body: `${recap.totals.repositoriesTouched} active repos · ${recap.totals.pullRequests} PRs · Top language: ${recap.topLanguage.name} (${recap.topLanguage.percentage.toFixed(1)}%).`,
-      footerTag: "SLIDE 2/6 · GITLORE",
+      footerTag: "SLIDE 2/6 · GITWRAPPED",
     },
     {
       index: 2,
@@ -375,7 +375,7 @@ export function getCarouselSlides(
       kicker: `${handle} · CONFESSION BOOTH`,
       headline: confessions[0]?.confession ?? "I started more projects than I finished.",
       body: confessions[0]?.receipt ?? `${recap.totals.repositoriesTouched} repositories in ${recap.year}`,
-      footerTag: "SLIDE 4/6 · GITLORE",
+      footerTag: "SLIDE 4/6 · GITWRAPPED",
     },
     {
       index: 4,
@@ -387,7 +387,7 @@ export function getCarouselSlides(
       kicker: `${handle} · BADGE UNLOCKED`,
       headline: topUnlocked ? topUnlocked.name.toUpperCase() : "MAIN CHARACTER ENERGY",
       body: topUnlocked ? `${topUnlocked.description} (${topUnlocked.progressLabel})` : `${recap.totals.commits} commits recorded.`,
-      footerTag: "SLIDE 5/6 · GITLORE",
+      footerTag: "SLIDE 5/6 · GITWRAPPED",
     },
     {
       index: 5,
@@ -399,7 +399,7 @@ export function getCarouselSlides(
       kicker: `${handle} · ROAST MY GITHUB`,
       headline: roasts[1]?.headline ?? roasts[0]?.headline ?? "TOO MANY TABS",
       body: roasts[1]?.roast ?? roasts[0]?.roast ?? "Your commit history speaks for itself.",
-      footerTag: "SLIDE 6/6 · GITLORE.DEV",
+      footerTag: "SLIDE 6/6 · GITWRAPPED",
     },
   ];
 }
@@ -454,7 +454,7 @@ export async function exportCarouselSlidePng(
   ctx.fillStyle = "#151515";
   ctx.font = `700 24px "JetBrains Mono", monospace`;
   ctx.fillText(spec.footerTag, 112, height - 132);
-  ctx.fillText("gitlore.", width - 220, height - 132);
+  ctx.fillText("gitwrapped.", width - 220, height - 132);
 
   return canvasToBlob(canvas);
 }

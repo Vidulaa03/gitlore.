@@ -30,7 +30,7 @@ export default function RoastPage() {
       .map((c) => `• ${c.label}: "${c.headline}" (${c.receipt})`)
       .join("\n");
     await navigator.clipboard?.writeText(
-      `My GitLore ${recap.year} Roast (${intensity.toUpperCase()}):\n${summary}`
+      `My GitWrapped ${recap.year} Roast (${intensity.toUpperCase()}):\n${summary}`
     );
     setCopiedKey("all");
     setTimeout(() => setCopiedKey(null), 2000);

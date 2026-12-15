@@ -18,7 +18,7 @@ export default function PrivacyPage() {
       await disconnectAndDeleteData();
       setStatus("deleted");
       setMessage(
-        "Your GitLore session, encrypted OAuth token, and stored recap snapshots have been permanently deleted."
+        "Your GitWrapped session, encrypted OAuth token, and stored recap snapshots have been permanently deleted."
       );
     } catch {
       setStatus("error");
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
               DATA ACCURACY &amp; PRIVACY
             </span>
             <h1 className="mt-4 font-punch text-4xl uppercase sm:text-5xl">
-              HOW GITLORE COUNTS, PROTECTS &amp; DELETES YOUR DATA.
+              HOW GITWRAPPED COUNTS, PROTECTS &amp; DELETES YOUR DATA.
             </h1>
             <p className="mt-3 font-display text-base text-[#151515]/80">
               No black-box metrics. No fake stats. No hidden retention.
@@ -121,7 +121,7 @@ export default function PrivacyPage() {
           {/* Delete & Disconnect */}
           <section className="lore-card rounded-3xl bg-[#151515] p-6 text-[#F5F1E8] sm:p-8 space-y-4">
             <h2 className="font-punch text-xl uppercase text-[#FF5738]">
-              Disconnect &amp; Delete GitLore Data
+              Disconnect &amp; Delete GitWrapped Data
             </h2>
             <p className="font-display text-sm text-[#F5F1E8]/85">
               Remove your GitHub connection, revoke session cookies, and erase all

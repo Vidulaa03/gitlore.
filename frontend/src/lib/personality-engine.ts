@@ -177,7 +177,7 @@ export function classifyDeveloperPersonality(
     tagline: meta.tagline,
     description: meta.description,
     disclaimer:
-      "Playful GitLore archetype derived transparently from observable repository, language, and PR distribution — never a scientific metric or measure of engineering ability.",
+      "Playful GitWrapped archetype derived transparently from observable repository, language, and PR distribution — never a scientific metric or measure of engineering ability.",
     dominantColor: meta.dominantColor,
     evidence,
   };

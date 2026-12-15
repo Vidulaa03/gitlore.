@@ -186,7 +186,7 @@ const BASE_DEMO: AnnualRecapData = {
     description:
       "Your 2026 activity spans 27 repositories, a bold October experimentation wave, and hopping from TypeScript UIs straight into Rust memory puzzles.",
     disclaimer:
-      "Playful GitLore archetype derived strictly from your observable repository, language, and contribution patterns — never a measure of developer skill or hours worked.",
+      "Playful GitWrapped archetype derived strictly from your observable repository, language, and contribution patterns — never a measure of developer skill or hours worked.",
     dominantColor: "orange",
     evidence: [
       {

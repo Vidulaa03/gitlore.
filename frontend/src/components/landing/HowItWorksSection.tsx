@@ -47,7 +47,7 @@ export function HowItWorksSection() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <span className="inline-block rounded-lg border-2 border-[#F5F1E8] bg-[#FF79B9] px-3 py-1 font-mono-lore text-xs font-bold uppercase tracking-widest text-[#151515]">
-              HOW GITLORE WORKS
+              HOW GITWRAPPED WORKS
             </span>
             <h2 className="mt-4 font-punch text-4xl leading-[0.95] uppercase sm:text-6xl">
               FROM RAW COMMITS TO{" "}

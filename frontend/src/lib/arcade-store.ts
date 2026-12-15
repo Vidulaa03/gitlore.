@@ -85,7 +85,7 @@ export function getRankFromXp(xp: number): {
   if (xp < 750) return { title: "Merge Tactician", level: 2, nextLevelXp: 750 };
   if (xp < 1600) return { title: "Bug Bounty Hunter", level: 3, nextLevelXp: 1600 };
   if (xp < 3000) return { title: "Chaos Captain", level: 4, nextLevelXp: 3000 };
-  return { title: "GitLore Legend", level: 5, nextLevelXp: 5000 };
+  return { title: "GitWrapped Legend", level: 5, nextLevelXp: 5000 };
 }
 
 export function loadArcadeStats(): ArcadeProfileStats {

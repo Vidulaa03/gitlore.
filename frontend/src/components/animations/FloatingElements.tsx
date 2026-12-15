@@ -25,7 +25,7 @@ export function BrandLogo({
         {"</>"}
       </span>
       <span>
-        gitlore<span className="text-[#FF5738]">.</span>
+        gitwrapped<span className="text-[#FF5738]">.</span>
       </span>
     </span>
   );

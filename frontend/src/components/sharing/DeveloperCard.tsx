@@ -50,7 +50,7 @@ export function DeveloperCard({
         {/* Card header */}
         <div className="flex items-center justify-between border-b-[3px] border-[#151515] bg-[#151515] px-5 py-3 text-[#F5F1E8]">
           <span className="font-punch text-lg tracking-tight text-[#D5FF36]">
-            gitlore.
+            gitwrapped.
           </span>
           <span className="font-mono-lore text-xs font-bold uppercase">
             {recap.year} {recap.isDemo ? "· SAMPLE" : "· VERIFIED"}

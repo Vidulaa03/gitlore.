@@ -651,7 +651,7 @@ function Slide09Card({ recap }: { recap: AnnualRecapData }) {
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `gitlore-${recap.year}-${format}.png`;
+      a.download = `gitwrapped-${recap.year}-${format}.png`;
       a.click();
       URL.revokeObjectURL(url);
     } finally {
@@ -740,8 +740,8 @@ function Slide10Finale({
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `My ${recap.year} GitLore Recap`,
-          text: `I got ${recap.personality.title} on GitLore (${recap.totals.commits} commits in ${recap.year})!`,
+          title: `My ${recap.year} GitWrapped Recap`,
+          text: `I got ${recap.personality.title} on GitWrapped (${recap.totals.commits} commits in ${recap.year})!`,
           url: shareUrl,
         });
         return;
