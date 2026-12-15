@@ -201,7 +201,7 @@ export default function RecapPage() {
       <main className="relative flex flex-1 flex-col overflow-x-hidden overflow-y-auto">
         {loading ? (
           <div className="flex flex-1 items-center justify-center font-punch text-2xl uppercase">
-            Unpacking 2026 Lore...
+            Building your 2026 recap...
           </div>
         ) : (
           <AnimatePresence mode="wait" custom={direction}>

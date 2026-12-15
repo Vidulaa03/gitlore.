@@ -105,7 +105,7 @@ function ArcadeContent() {
                   FRIEND CHALLENGE RECEIVED
                 </span>
                 <h2 className="mt-2 font-punch text-2xl uppercase">
-                  @{incomingChallenge.challenger} CHALLENGED YOUR LORE!
+                  @{incomingChallenge.challenger} CHALLENGED YOUR STATS!
                 </h2>
                 <p className="mt-1 font-display text-sm font-semibold">
                   Archetype: {incomingChallenge.archetype} · {incomingChallenge.commits.toLocaleString()} commits · Top Lang: {incomingChallenge.topLanguage}

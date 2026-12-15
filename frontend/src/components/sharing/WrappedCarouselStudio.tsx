@@ -239,7 +239,7 @@ export function WrappedCarouselStudio({
             </h2>
             <p className="max-w-xl font-display text-sm text-[#F5F1E8]/80">
               Generate a shareable challenge link encoding your archetype ({recap.personality.title}),
-              commit stats, and top language so friends can compare lore and play the Arcade against you.
+              commit stats, and top language so friends can compare stats and play the Arcade against you.
             </p>
           </div>
 

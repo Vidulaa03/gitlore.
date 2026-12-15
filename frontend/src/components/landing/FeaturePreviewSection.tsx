@@ -192,7 +192,7 @@ export function FeaturePreviewSection() {
                 EXPORTABLE CARDS
               </span>
               <h3 className="mt-4 font-punch text-2xl uppercase">
-                FLEX YOUR LORE IN 3 FORMATS
+                SHARE YOUR YEAR IN 3 FORMATS
               </h3>
               <p className="mt-2 font-display text-sm font-medium">
                 Download high-res PNG cards sized for Instagram Stories (1080×1920),

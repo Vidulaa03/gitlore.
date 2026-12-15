@@ -58,9 +58,9 @@ const SPRINT_POOL: SprintQuestion[] = [
     id: "b6",
     tier: "Spicy",
     prompt: "What does this Python slice return?",
-    code: `"gitlore"[::-1][:3]`,
-    options: [`"git"`, `"ero"`, `"erol"`, `"lore"`],
-    answer: `"ero"`,
+    code: `"gitwrapped"[::-1][:3]`,
+    options: [`"git"`, `"dep"`, `"depp"`, `"wrapped"`],
+    answer: `"dep"`,
   },
   {
     id: "b7",

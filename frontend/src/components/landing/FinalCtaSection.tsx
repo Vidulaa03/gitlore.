@@ -20,7 +20,7 @@ export function FinalCtaSection() {
         rotate={-8}
         delay={0.4}
       >
-        <StarBurstSticker fill="#7957FF" label="LORE" />
+        <StarBurstSticker fill="#7957FF" label="WRAPPED" />
       </FloatingDrift>
 
       <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6">
@@ -32,7 +32,7 @@ export function FinalCtaSection() {
         <h2 className="mt-6 font-punch text-4xl leading-[0.92] tracking-tight uppercase sm:text-6xl md:text-7xl">
           SO, WHAT&apos;S YOUR{" "}
           <span className="inline-block rotate-1 rounded-2xl border-[3px] border-[#151515] bg-[#FF5738] px-4 py-1 text-[#F5F1E8] shadow-[6px_6px_0px_#151515]">
-            GITHUB LORE?
+            YOUR GITHUB YEAR?
           </span>
         </h2>
 

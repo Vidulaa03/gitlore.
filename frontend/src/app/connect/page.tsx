@@ -30,7 +30,7 @@ const LOADING_MESSAGES = [
   "Digging through your repositories...",
   "Finding your coding era...",
   "Counting those commits...",
-  "Investigating your developer lore...",
+  "Investigating your developer stats...",
   "Putting your year together...",
 ];
 
@@ -53,7 +53,7 @@ const ERROR_MESSAGES: Record<string, { title: string; detail: string }> = {
   oauth_unconfigured: {
     title: "GitHub OAuth App Not Configured",
     detail:
-      "The backend does not have GITHUB_CLIENT_ID / GITHUB_CLIENT_SECRET set yet. You can still use Add My Own GitHub below for instant public profile lore!",
+      "The backend does not have GITHUB_CLIENT_ID / GITHUB_CLIENT_SECRET set yet. You can still use Add My Own GitHub below for an instant public GitHub recap!",
   },
 };
 

@@ -1,11 +1,12 @@
 # GitWrapped Deployment Guide
 
-## 1. Frontend (Vercel)
-1. Import the repository into Vercel and set the **Root Directory** to `frontend`.
+## 1. Frontend (Render)
+1. Import the repository into Render and set the **Root Directory** to `frontend`.
 2. Configure environment variables:
-   - `NEXT_PUBLIC_APP_URL=https://your-gitwrapped-domain.vercel.app`
-   - `NEXT_PUBLIC_API_BASE_URL=https://api.your-gitwrapped-domain.com`
-3. Build command: `pnpm build` (automatically detected).
+   - `NEXT_PUBLIC_APP_URL=https://your-frontend.onrender.com`
+   - `NEXT_PUBLIC_API_BASE_URL=https://your-backend.onrender.com`
+   - `GITHUB_PUBLIC_API_TOKEN=<server-side token for public GitHub API lookups>`
+3. Set the root directory to `frontend`, use `pnpm install --frozen-lockfile` as the build command, and `pnpm start` as the start command.
 
 ## 2. Database (SQLite)
 The backend creates and initializes its SQLite database at `backend/data/gitlore.sqlite` by default. In production, set `DATABASE_PATH` to a persistent mounted volume path and deploy a single backend instance; ephemeral storage or multiple instances will not share database state.

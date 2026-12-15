@@ -17,7 +17,7 @@ const STEPS = [
   },
   {
     number: "02",
-    title: "DISCOVER YOUR LORE",
+    title: "DISCOVER YOUR YEAR",
     copy: "Swipe through 10 animated story slides, play 5 timed Arcade games (Commit or Cap?, Debug This Mess, Build in 60), and unlock 8 internet badges.",
     bg: "bg-[#7957FF]",
     ink: "text-[#F5F1E8]",

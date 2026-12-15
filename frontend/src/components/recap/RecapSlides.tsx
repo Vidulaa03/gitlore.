@@ -271,7 +271,7 @@ function Slide04Personality({ recap }: { recap: AnnualRecapData }) {
             yOffset={8}
             rotate={8}
           >
-            <StarBurstSticker fill="#D5FF36" label="LORE" />
+            <StarBurstSticker fill="#D5FF36" label="WRAPPED" />
           </FloatingDrift>
           <div className="lore-card-lg -rotate-2 rounded-[2.25rem] bg-[#151515] p-5 sm:p-6">
             <ArchetypeIllustration archetype={personality.primary} />
@@ -671,7 +671,7 @@ function Slide09Card({ recap }: { recap: AnnualRecapData }) {
             slide 09 · your developer card
           </span>
           <h2 className="font-punch text-4xl leading-none uppercase sm:text-6xl">
-            CLAIM YOUR LORE ID.
+            CLAIM YOUR DEVELOPER ID.
           </h2>
           <p className="max-w-lg font-display text-base text-[#151515]/85 sm:text-lg">
             Hover or tilt your card. Pick an export format and download a crisp PNG,
@@ -785,7 +785,7 @@ function Slide10Finale({
       </h2>
 
       <p className="mt-5 font-display text-xl font-bold sm:text-3xl">
-        Your code. Your chaos. Your lore.
+        Your code. Your chaos. Your year.
       </p>
 
       <div className="mt-8 grid w-full max-w-3xl gap-3.5 sm:grid-cols-2">

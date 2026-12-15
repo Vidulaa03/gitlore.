@@ -12,7 +12,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "GitWrapped — Your commits have a story. We tell it.",
   description:
-    "Transform your GitHub activity into an interactive, playful, Spotify-Wrapped-inspired annual developer recap, mini-games, achievements, and shareable lore card.",
+    "Transform your GitHub activity into an interactive, playful, Spotify-Wrapped-inspired annual developer recap, mini-games, achievements, and shareable developer card.",
 };
 
 export default function RootLayout({

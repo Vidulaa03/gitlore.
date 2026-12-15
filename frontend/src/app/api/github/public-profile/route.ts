@@ -17,10 +17,15 @@ import type {
   WeekdayActivity,
 } from "@/types/gitlore";
 
+const GH_PUBLIC_API_TOKEN = process.env.GITHUB_PUBLIC_API_TOKEN?.trim();
+
 const GH_HEADERS: Record<string, string> = {
   Accept: "application/vnd.github+json",
   "User-Agent": "GitWrapped-App/1.0",
   "X-GitHub-Api-Version": "2022-11-28",
+  ...(GH_PUBLIC_API_TOKEN
+    ? { Authorization: `Bearer ${GH_PUBLIC_API_TOKEN}` }
+    : {}),
 };
 
 const LANG_COLORS: Record<string, string> = {
